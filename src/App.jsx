@@ -13,7 +13,10 @@ function App() {
       })
   }, [cep]) 
 
-  
+  function limparPesquisa(){
+    setCep("")
+    setDados(null)
+  }
 
   return (
     <>
@@ -29,10 +32,10 @@ function App() {
         />
 
           <button
-            onClick={() => setCep(cep)}
+            onClick={limparPesquisa}
             className="button"
           >
-            Pesquisar
+            Limpar pesquisar
           </button>
 
         {dados && ( // se tiver dados o código após o && será renderizado
